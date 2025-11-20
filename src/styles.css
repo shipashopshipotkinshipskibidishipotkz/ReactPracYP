@@ -32,7 +32,6 @@ body {
   padding: 0;
 }
 
-/* --- Layout & Common --- */
 .navbar {
   display: flex;
   justify-content: space-between;
@@ -63,7 +62,6 @@ h1, h2, h3, h4 {
   margin-bottom: 1rem;
 }
 
-/* --- Buttons --- */
 button {
   background: var(--primary);
   color: white;
@@ -102,7 +100,6 @@ button.link-btn {
   display: inline-block;
 }
 
-/* --- Product List & Card --- */
 .products-container {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
@@ -150,7 +147,7 @@ button.link-btn {
   gap: 10px;
 }
 
-/* --- Forms --- */
+
 .form {
   display: flex;
   flex-direction: column;
@@ -160,7 +157,7 @@ button.link-btn {
 }
 
 .dashboard .form {
-  margin: 0; /* Reset margin for dashboard forms */
+  margin: 0; 
 }
 
 .form label {
@@ -191,12 +188,10 @@ button.link-btn {
 }
 
 .auth-page {
-  /* Если используется wrapper для логина */
   max-width: 400px;
   margin: 2rem auto;
 }
 
-/* --- Reviews --- */
 .reviews-container {
   margin-top: 20px;
   border-top: 1px solid var(--border);
@@ -246,7 +241,6 @@ button.link-btn {
   color: var(--text-light);
 }
 
-/* --- Cart & Tables --- */
 .cart-table, .orders-table {
   width: 100%;
   border-collapse: collapse;
@@ -276,7 +270,6 @@ button.link-btn {
   margin-top: 10px;
 }
 
-/* --- Dashboard --- */
 .dashboard-header {
   display: flex;
   justify-content: space-between;
@@ -292,7 +285,6 @@ button.link-btn {
   background-color: var(--bg);
 }
 
-/* --- Checkout --- */
 .order-summary {
   background: var(--bg-card);
   padding: 15px;
